@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية تقنيات المستقبل</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>مرحباً بك في منصة التعلّم الرقمي</h1>
+            <p>بوابتك لاحتراف مجالات المستقبل من خلال دورات متخصصة ومقاطع تطبيقية</p>
+            <a href="#courses" class="btn-main">ابدأ تصفح الكورسات</a>
+        </div>
+    </section>
+
+    <section id="courses" class="courses-section">
+        <div class="container">
+            <h2 class="section-title">الكورسات المتاحة</h2>
+            <div class="courses-grid">
+                
+                <div class="course-card">
+                    <div class="course-icon color-red">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>الأمن السيبراني</h3>
+                    <p>تعلم حماية الأنظمة واكتشاف الثغرات الرقمية.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-cyber')">عرض التفاصيل</button>
+                    
+                    <div class="course-details" id="details-cyber">
+                        <div class="details-inner">
+                            <p><strong>المدرب:</strong> م. رامي (كربتد)</p>
+                            <p><strong>السعر:</strong> مجاني (محتوى إرشادي)</p>
+                            <div class="video-container">
+                                <iframe src="https://www.youtube.com/embed/BYBvUCI8Mtk" frameborder="0" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon color-purple">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>الذكاء الاصطناعي</h3>
+                    <p>بناء نماذج تحاكي العقل البشري وتتنبأ بالبيانات.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-ai')">عرض التفاصيل</button>
+                    
+                    <div class="course-details" id="details-ai">
+                        <div class="details-inner">
+                            <p><strong>المدرب:</strong> فريق Sop 2</p>
+                            <p><strong>السعر:</strong> 450 ريال</p>
+                            <div class="video-container">
+                                <iframe src="https://www.youtube.com/embed/qlqrZD88Dis" frameborder="0" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon color-blue">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>علم البيانات</h3>
+                    <p>تحليل البيانات الضخمة وتحويلها إلى قرارات ذكية.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-data')">عرض التفاصيل</button>
+                    
+                    <div class="course-details" id="details-data">
+                        <div class="details-inner">
+                            <p><strong>المدرب:</strong> وليد الشارع</p>
+                            <p><strong>السعر:</strong> 300 ريال</p>
+                            <div class="video-container">
+                                <iframe src="https://www.youtube.com/embed/uhgKJmIFLmE" frameborder="0" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon color-green">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>لغة بايثون</h3>
+                    <p>احتراف اللغة الأكثر طلباً في سوق العمل البرمجي.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-python')">عرض التفاصيل</button>
+                    
+                    <div class="course-details" id="details-python">
+                        <div class="details-inner">
+                            <p><strong>المدرب:</strong> فريق Sop 2</p>
+                            <p><strong>السعر:</strong> 200 ريال</p>
+                            <div class="video-container">
+                                <iframe src="https://www.youtube.com/embed/lCvYkIqZXG4" frameborder="0" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleDetails(id) {
+            const detailElement = document.getElementById(id);
+            // إغلاق أي تفاصيل أخرى مفتوحة (اختياري لجعل الشكل أرتب)
+            document.querySelectorAll('.course-details').forEach(el => {
+                if(el.id !== id) el.style.display = 'none';
+            });
+            
+            if (detailElement.style.display === "block") {
+                detailElement.style.display = "none";
+            } else {
+                detailElement.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
